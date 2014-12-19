@@ -6,7 +6,7 @@
 
 Программа позволяет создавать многоугольники любой формы и выполнять над ними логические операции. Данные о фигурах представлены в слоях. Фигуры могут быть раскрашены. Также возможно сохранение данных в файлы и открытие их.
 
-![https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph3.jpg](Рисование фигур)
+![Рисование фигур](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph3.jpg)
 
 ![Результат операции пересечения](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph-intersection.jpg)
 
