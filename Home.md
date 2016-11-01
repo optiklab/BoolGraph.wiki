@@ -16,12 +16,12 @@ The program allows to create polygons of any form and to carry out over them log
 
 Программа позволяет создавать многоугольники любой формы и выполнять над ними логические операции. Данные о фигурах представлены в слоях. Фигуры могут быть раскрашены. Также возможно сохранение данных в файлы и открытие их.
 
-![Рисование фигур / Draw a shapes](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph3.jpg)
+![Рисование фигур / Draw a shapes](https://optiklab.github.io/blog/img/BoolGraph3.jpg)
 
-![Результат операции пересечения / Result of intersection operation](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph-intersection.jpg)
+![Результат операции пересечения / Result of intersection operation](https://optiklab.github.io/blog/img/BoolGraph-intersection.jpg)
 
-![Перед операцией объединения / Before union operation](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph6.jpg)
+![Перед операцией объединения / Before union operation](https://optiklab.github.io/blog/img/BoolGraph6.jpg)
 
-![Результат операции объединения / Union operation result](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph6-union.jpg)
+![Результат операции объединения / Union operation result](https://optiklab.github.io/blog/img/BoolGraph6-union.jpg)
 
-![Результат операции разности / Result of difference operation](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/BoolGraph-minus.jpg)
+![Результат операции разности / Result of difference operation](https://optiklab.github.io/blog/img/BoolGraph-minus.jpg)
